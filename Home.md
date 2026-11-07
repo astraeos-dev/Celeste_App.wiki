@@ -14,6 +14,7 @@ comment vérifier le résultat.
 | [Ajouter une planète mineure](Ajouter-une-planete-mineure) | ajouter un astéroïde ou une planète naine (Hygie, Quaoar…) |
 | [Ajouter une comète](Ajouter-une-comete) | ce qu'il faut pour suivre une comète (pas encore pris en charge) |
 | [Ajouter une étoile](Ajouter-une-etoile) | une étoile pour les rapprochements de la Lune, ou nommée sur la carte |
+| [Ajouter une pluie d'étoiles filantes](Ajouter-une-pluie-d-etoiles-filantes) | une pluie de plus parmi les évènements (calendrier de l'IMO) |
 | [Ajouter une langue](Ajouter-une-langue) | traduire l'interface dans une cinquième langue |
 | [Tester ses modifications](Tester-ses-modifications) | lancer les tests, l'auto-test, vérifier contre JPL Horizons |
 | [Publier une version](Publier-une-version) | numéro de version, tag, exécutable et programme d'installation Windows |

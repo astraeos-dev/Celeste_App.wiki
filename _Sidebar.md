@@ -5,6 +5,7 @@
 - [Ajouter une planète mineure](Ajouter-une-planete-mineure)
 - [Ajouter une comète](Ajouter-une-comete)
 - [Ajouter une étoile](Ajouter-une-etoile)
+- [Ajouter une pluie d'étoiles filantes](Ajouter-une-pluie-d-etoiles-filantes)
 - [Ajouter une langue](Ajouter-une-langue)
 - [Tester ses modifications](Tester-ses-modifications)
 - [Publier une version](Publier-une-version)
