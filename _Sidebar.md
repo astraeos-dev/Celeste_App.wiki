@@ -7,6 +7,7 @@
 - [Ajouter une étoile](Ajouter-une-etoile)
 - [Ajouter une pluie d'étoiles filantes](Ajouter-une-pluie-d-etoiles-filantes)
 - [Ajouter une langue](Ajouter-une-langue)
+- [Ajouter un instrument à l'atelier](Ajouter-un-instrument)
 - [Tester ses modifications](Tester-ses-modifications)
 - [Publier une version](Publier-une-version)
 

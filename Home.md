@@ -16,6 +16,7 @@ comment vérifier le résultat.
 | [Ajouter une étoile](Ajouter-une-etoile) | une étoile pour les rapprochements de la Lune, ou nommée sur la carte |
 | [Ajouter une pluie d'étoiles filantes](Ajouter-une-pluie-d-etoiles-filantes) | une pluie de plus parmi les évènements (calendrier de l'IMO) |
 | [Ajouter une langue](Ajouter-une-langue) | traduire l'interface dans une cinquième langue |
+| [Ajouter un instrument à l'atelier](Ajouter-un-instrument) | un nouvel instrument à imprimer, calculé pour le lieu |
 | [Tester ses modifications](Tester-ses-modifications) | lancer les tests, l'auto-test, vérifier contre JPL Horizons |
 | [Publier une version](Publier-une-version) | numéro de version, tag, exécutable et programme d'installation Windows |
 
